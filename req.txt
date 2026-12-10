@@ -1,0 +1,15 @@
+flask
+streamlit
+requests
+python-dotenv
+validators
+PyGithub
+
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+
+sentence-transformers
+faiss-cpu
